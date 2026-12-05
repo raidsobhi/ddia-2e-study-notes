@@ -23,6 +23,7 @@ The goal is to build durable understanding through:
 │       ├── README.md
 │       ├── operational-oltp-vs-analytical-olap.md
 │       └── data-warehouses-lakes-lakehouses.md
+│       └── cloud-vs-self-hosting.md
 └── templates/
     └── explanation-template.md
 ```
